@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FindEZ Browse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-protected="true" data-admin-only="false">
+  <header class="page-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">FindEZ</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="report.html" class="">Report</a></li>
+        <li><a href="browse.html" class="active">Browse</a></li>
+        <li><a href="claim.html" class="">Claim</a></li>
+        <li id="adminLink"><a href="admin.html" class="">Admin</a></li>
+      </ul>
+    </nav>
+    <div class="notice">
+      <strong>Logged in as:</strong> <span id="userBox"></span>
+      <div class="button-row" style="margin-top:14px;">
+        <a class="btn btn-secondary" href="login.html">Go to Login</a>
+        <button class="btn btn-danger" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+<main class="main-content">
+  <div class="section-heading">
+    <p class="tag">Browse Items</p>
+    <h2>Search Available Listings</h2>
+    <p>Submitted reports now show item images in the listings.</p>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search item name, category, or location..." />
+    <select id="categoryFilter">
+      <option>All Categories</option>
+      <option>ID Cards</option>
+      <option>Wallets</option>
+      <option>Electronics</option>
+      <option>Bags</option>
+      <option>Books</option>
+      <option>Others</option>
+    </select>
+    <select id="statusFilter">
+      <option>All Status</option>
+      <option>Lost</option>
+      <option>Found</option>
+      <option>Pending</option>
+      <option>Claimed</option>
+      <option>Returned</option>
+    </select>
+    <button class="btn btn-primary" id="searchButton" type="button">Search</button>
+  </div>
+
+  <div class="listing-grid" id="listingGrid"></div>
+</main>
+
+  <footer class="footer">
+    <h3>FindEZ</h3>
+    <p>Lost and Found Management System</p>
+    <p>Copyright © 2026, All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FindEZ Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-protected="true" data-admin-only="true">
+  <header class="page-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">FindEZ</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="report.html" class="">Report</a></li>
+        <li><a href="browse.html" class="">Browse</a></li>
+        <li><a href="claim.html" class="">Claim</a></li>
+        <li id="adminLink"><a href="admin.html" class="active">Admin</a></li>
+      </ul>
+    </nav>
+    <div class="notice">
+      <strong>Logged in as:</strong> <span id="userBox"></span>
+      <div class="button-row" style="margin-top:14px;">
+        <a class="btn btn-secondary" href="login.html">Go to Login</a>
+        <button class="btn btn-danger" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+<main class="main-content">
+  <div class="section-heading">
+    <p class="tag">Admin Panel</p>
+    <h2>Admin Monitoring Dashboard</h2>
+  </div>
+
+  <h2 style="font-size:1.5rem; margin-bottom:16px;">Submitted Item Reports</h2>
+  <div class="table-wrap" style="margin-bottom:32px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Item</th>
+          <th>Type</th>
+          <th>Category</th>
+          <th>Location</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="adminItemsBody"></tbody>
+    </table>
+  </div>
+
+  <h2 style="font-size:1.5rem; margin-bottom:16px;">Claim Requests</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Item</th>
+          <th>Proof</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="adminClaimsBody"></tbody>
+    </table>
+  </div>
+</main>
+
+  <footer class="footer">
+    <h3>FindEZ</h3>
+    <p>Lost and Found Management System</p>
+    <p>Copyright © 2026, All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

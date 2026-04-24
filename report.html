@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FindEZ Report</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-protected="true" data-admin-only="false">
+  <header class="page-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">FindEZ</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="report.html" class="active">Report</a></li>
+        <li><a href="browse.html" class="">Browse</a></li>
+        <li><a href="claim.html" class="">Claim</a></li>
+        <li id="adminLink"><a href="admin.html" class="">Admin</a></li>
+      </ul>
+    </nav>
+    <div class="notice">
+      <strong>Logged in as:</strong> <span id="userBox"></span>
+      <div class="button-row" style="margin-top:14px;">
+        <a class="btn btn-secondary" href="login.html">Go to Login</a>
+        <button class="btn btn-danger" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+<main class="main-content">
+  <div class="section-heading">
+    <p class="tag">Report Section</p>
+    <h2>Report Lost or Found Items</h2>
+  </div>
+
+  <div class="forms-grid">
+    <form class="form-card" id="lostForm">
+      <h3>Report Lost Item</h3>
+      <input type="text" id="lostItemName" placeholder="Item Name" required />
+      <input type="text" id="lostCategory" placeholder="Category" required />
+      <input type="date" id="lostDate" required />
+      <input type="text" id="lostLocation" placeholder="Last Seen Location" required />
+      <textarea id="lostDescription" placeholder="Description" required></textarea>
+      <label class="file-label" for="lostImage">Upload Item Image</label>
+      <input type="file" id="lostImage" accept="image/*" />
+      <div class="image-preview" id="lostPreview"><span>No image selected</span></div>
+      <button type="submit" class="btn btn-primary">Submit Lost Report</button>
+      <p id="lostMessage" class="hidden"></p>
+    </form>
+
+    <form class="form-card" id="foundForm">
+      <h3>Report Found Item</h3>
+      <input type="text" id="foundItemName" placeholder="Item Name" required />
+      <input type="text" id="foundCategory" placeholder="Category" required />
+      <input type="date" id="foundDate" required />
+      <input type="text" id="foundLocation" placeholder="Found Location" required />
+      <textarea id="foundDescription" placeholder="Description" required></textarea>
+      <label class="file-label" for="foundImage">Upload Item Image</label>
+      <input type="file" id="foundImage" accept="image/*" />
+      <div class="image-preview" id="foundPreview"><span>No image selected</span></div>
+      <button type="submit" class="btn btn-primary">Submit Found Report</button>
+      <p id="foundMessage" class="hidden"></p>
+    </form>
+  </div>
+</main>
+
+  <footer class="footer">
+    <h3>FindEZ</h3>
+    <p>Lost and Found Management System</p>
+    <p>Copyright © 2026, All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

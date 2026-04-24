@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FindEZ Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="login-layout">
+    <div class="login-side">
+      <p class="tag">FindEZ Access Portal</p>
+      <h1>Login to your Lost and Found Management System</h1>
+      <p style="margin-bottom:20px;">
+        Use your account to submit reports, browse items, add item images, and request claims.
+      </p>
+
+      <form class="login-card" id="loginForm">
+        <h2 style="font-size:1.6rem;">User Login</h2>
+        <input type="email" id="email" placeholder="Email address" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <select id="role" required>
+          <option value="">Select role</option>
+          <option>Student</option>
+          <option>Admin</option>
+        </select>
+        <button class="btn btn-primary" type="submit">Login</button>
+        <p id="loginMessage" class="hidden"></p>
+      </form>
+    </div>
+
+    <div class="login-panel-wrap">
+      <div>
+        <p class="tag">Demo Accounts</p>
+        <div class="login-card">
+          <h2 style="font-size:1.4rem;">Student Account</h2>
+          <p><strong>Email:</strong> student@findez.com</p>
+          <p><strong>Password:</strong> 123456</p>
+          <p><strong>Role:</strong> Student</p>
+        </div>
+        <br />
+        <div class="login-card">
+          <h2 style="font-size:1.4rem;">Admin Account</h2>
+          <p><strong>Email:</strong> admin@findez.com</p>
+          <p><strong>Password:</strong> admin123</p>
+          <p><strong>Role:</strong> Admin</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
